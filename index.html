@@ -182,6 +182,42 @@
           </p>
         </div>
         <div class="stack">
+          <div class="tool" tabindex="0" aria-label="TypeScript: Language">
+            <img src="https://skillicons.dev/icons?i=ts" width="26" height="26" alt="" loading="lazy" />
+            <span class="tooltip" role="tooltip">TypeScript<small>Language</small></span>
+          </div>
+          <div class="tool" tabindex="0" aria-label="PostgreSQL: Relational database">
+            <img src="https://skillicons.dev/icons?i=postgres" width="26" height="26" alt="" loading="lazy" />
+            <span class="tooltip" role="tooltip">PostgreSQL<small>Relational database</small></span>
+          </div>
+          <div class="tool" tabindex="0" aria-label="Prisma: Database ORM">
+            <img src="https://skillicons.dev/icons?i=prisma" width="26" height="26" alt="" loading="lazy" />
+            <span class="tooltip" role="tooltip">Prisma<small>Database ORM</small></span>
+          </div>
+          <div class="tool" tabindex="0" aria-label="Redis / Valkey: Queues & rate limiting">
+            <img src="https://skillicons.dev/icons?i=redis" width="26" height="26" alt="" loading="lazy" />
+            <span class="tooltip" role="tooltip">Redis / Valkey<small>Queues & rate limiting</small></span>
+          </div>
+          <div class="tool" tabindex="0" aria-label="BullMQ: Background jobs">
+            <span class="tool-monogram" aria-hidden="true">BQ</span>
+            <span class="tooltip" role="tooltip">BullMQ<small>Background jobs</small></span>
+          </div>
+          <div class="tool" tabindex="0" aria-label="Zod: Schema validation">
+            <span class="tool-monogram" aria-hidden="true">Z</span>
+            <span class="tooltip" role="tooltip">Zod<small>Schema validation</small></span>
+          </div>
+          <div class="tool" tabindex="0" aria-label="TanStack Query: Server state">
+            <span class="tool-monogram" aria-hidden="true">TQ</span>
+            <span class="tooltip" role="tooltip">TanStack Query<small>Server state</small></span>
+          </div>
+          <div class="tool" tabindex="0" aria-label="Vitest: Testing">
+            <img src="https://skillicons.dev/icons?i=vitest" width="26" height="26" alt="" loading="lazy" />
+            <span class="tooltip" role="tooltip">Vitest<small>Testing</small></span>
+          </div>
+          <div class="tool" tabindex="0" aria-label="Vite: Build tooling">
+            <img src="https://skillicons.dev/icons?i=vite" width="26" height="26" alt="" loading="lazy" />
+            <span class="tooltip" role="tooltip">Vite<small>Build tooling</small></span>
+          </div>
           <div class="tool" tabindex="0" aria-label="JavaScript: Language">
             <img
               src="https://skillicons.dev/icons?i=js"
@@ -343,7 +379,7 @@
               ><span class="chevron">⌄</span>
             </summary>
             <div class="detail-body">
-              Learning through Pathify, BlogNest, Streaming Backend, and
+              Learning through SplitCircle, Pathify, Daybook, and
               NutriLens — from data modeling and authentication to complete
               application flows.
             </div>
@@ -361,22 +397,40 @@
           </p>
         </div>
         <div class="projects">
-          <article class="project">
-            <div
-              class="project-preview pathify"
-              aria-label="Pathify project illustration"
-            >
-              <div class="mini-window">
-                <span class="window-dots">● ● ●</span
-                ><b>Your next step,<br />a little clearer.</b>
-                <div class="roadmap">
-                  <i>Start</i><span></span><i>Learn</i><span></span><i>Build</i>
-                </div>
-                <small>PATHIFY / LEARNING ROADMAPS</small>
-              </div>
-            </div>
+          <article class="project" id="splitcircle">
+            <a class="product-shot splitcircle-shot" href="assets/splitcircle-dashboard.png" target="_blank" rel="noopener" aria-label="View full SplitCircle dashboard screenshot">
+              <img src="assets/splitcircle-dashboard.png" alt="SplitCircle dashboard with anonymized demo account details" width="1716" height="917" loading="lazy" decoding="async" />
+            </a>
             <div class="project-top">
-              <span>01 · FULL-STACK</span><span class="live">LIVE</span>
+              <span>01 · FULL-STACK</span><span class="live">DEPLOYED MVP</span>
+            </div>
+            <h3>SplitCircle</h3>
+            <p>
+              Share group expenses with multiple payers and equal, exact, or
+              percentage splits. Track balances and settle up with a preserved
+              financial history.
+            </p>
+            <p>
+              Built with integer money arithmetic, idempotent writes, settlement
+              reversals, and reliable background email delivery.
+            </p>
+            <div class="tech">
+              React · TypeScript · Express · PostgreSQL · Prisma · BullMQ
+            </div>
+            <div class="project-links">
+              <a href="https://splitcircle12.vercel.app" target="_blank"
+                rel="noopener" aria-label="Open SplitCircle app">Live ↗</a>
+              <a href="https://github.com/Arsh2910/expense-sharing-platform"
+                target="_blank" rel="noopener"
+                aria-label="View SplitCircle source on GitHub">Code ↗</a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="product-shot goalweave-shot" href="assets/goalweave-dashboard.png" target="_blank" rel="noopener" aria-label="View full GoalWeave dashboard screenshot">
+              <img src="assets/goalweave-dashboard.png" alt="GoalWeave learning roadmap dashboard with a demo username" width="1716" height="917" loading="lazy" decoding="async" />
+            </a>
+            <div class="project-top">
+              <span>02 · FULL-STACK</span><span class="live">LIVE</span>
             </div>
             <h3>Pathify</h3>
             <p>
@@ -399,63 +453,35 @@
             </div>
           </article>
           <article class="project">
-            <div
-              class="project-preview blog"
-              aria-label="BlogNest API illustration"
-            >
-              <div class="mini-window">
-                <span class="window-dots">● ● ●</span><b>Stories, connected.</b
-                ><code>GET /api/posts<br /><span>200 OK</span></code
-                ><small>BLOGNEST / BLOGGING API</small>
-              </div>
-            </div>
+            <a class="product-shot daybook-shot" href="assets/daybook-product.png"
+              target="_blank" rel="noopener"
+              aria-label="View full Daybook product screenshot">
+              <img src="assets/daybook-product.png"
+                alt="Daybook journal homepage with the heading Make Your Days Count"
+                width="1864" height="991" loading="lazy" decoding="async" />
+            </a>
             <div class="project-top">
-              <span>02 · BACKEND</span><span>SOLO</span>
+              <span>03 · FULL-STACK</span><span>SOLO</span>
             </div>
-            <h3>BlogNest</h3>
+            <h3>Daybook</h3>
             <p>
-              A blogging API with nested comments, followed by a security audit
-              and hardening pass.
+              A personal challenge journal with custom durations, daily entries,
+              and mood tracking. Keep your reflections organized by challenge
+              and day, at your own pace.
             </p>
-            <div class="tech">Express · MongoDB · JWT · Zod</div>
+            <div class="tech">React · Express · MongoDB · JWT · Tailwind CSS</div>
             <div class="project-links">
+              <a href="https://daybook-one-swart.vercel.app"
+                target="_blank" rel="noopener">Live ↗</a>
               <a
-                href="https://github.com/Arsh2910/BlogNest"
+                href="https://github.com/Arsh2910/Journal"
                 target="_blank"
                 rel="noopener"
                 >Code ↗</a
               >
             </div>
           </article>
-          <article class="project">
-            <div
-              class="project-preview music"
-              aria-label="Streaming Backend illustration"
-            >
-              <div class="mini-window">
-                <span class="window-dots">● ● ●</span><b>Behind every track.</b>
-                <div class="wave" aria-hidden="true">▂ ▅ ▃ ▇ ▄ ▆ ▂ ▅ ▃</div>
-                <small>AUTH · PLAYLISTS · ALBUMS</small>
-              </div>
-            </div>
-            <div class="project-top">
-              <span>03 · BACKEND</span><span>SOLO</span>
-            </div>
-            <h3>Streaming Backend</h3>
-            <p>
-              A Spotify-style backend with authentication, playlists, albums,
-              and artist profiles.
-            </p>
-            <div class="tech">Node.js · Express · MongoDB · JWT</div>
-            <div class="project-links">
-              <a
-                href="https://github.com/Arsh2910/Spotify-project-backend"
-                target="_blank"
-                rel="noopener"
-                >Code ↗</a
-              >
-            </div>
-          </article>
+
           <article class="project">
             <div
               class="project-preview nutrition"
